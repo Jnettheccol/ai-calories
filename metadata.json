@@ -1,0 +1,6 @@
+{
+  "name": "Calorie Tracker",
+  "description": "An AI-powered calorie tracking application foundation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
